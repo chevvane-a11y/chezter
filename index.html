@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Kobe & Coco Puff — a fictional adult-only vape shop website created for a class project.">
+  <meta name="theme-color" content="#11111b">
+  <title>Kobe & Coco Puff | Vape Shop</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body id="top">
+  <div class="age-notice">
+    <span class="notice-dot" aria-hidden="true"></span>
+    <span>Adults 18+ only. Nicotine is addictive. This is a fictional class-project shop.</span>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#top" aria-label="Kobe & Coco Puff">
+        <span class="brand-symbol" aria-hidden="true"><span></span><span></span></span>
+        <span>Kobe<span class="brand-light"> &amp; Coco puff</span></span>
+      </a>
+
+      <button class="menu-toggle" id="menu-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="primary-nav">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+        <a href="#about">Our story</a>
+        <a href="#products">Product display</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button id="theme-toggle" class="theme-toggle" type="button" aria-pressed="false">
+        <span class="theme-icon" aria-hidden="true">◐</span><span class="theme-label">Dark mode</span>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-glow hero-glow-one"></div>
+      <div class="hero-glow hero-glow-two"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="eyebrow-line"></span><span id="greeting">Welcome to Kobe &amp; Coco Puff</span>
+          <h1>Find your flavor.<br><span>Know your device.</span></h1>
+          <p class="hero-description">Check out what's in store, learn about us, and get in touch, all in one place.</p>
+          <div class="hero-buttons">
+            <a class="button button-primary" href="#products">View product display <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="#about">Discover our story</a>
+          </div>
+          <p class="hero-disclaimer">For adults 18+ only. We do not encourage non-users to start using nicotine.</p>
+        </div>
+        <div class="hero-image-wrap">
+          <div class="image-frame">
+            <img src="c1.jpg" alt="Vape devices displayed together" class="hero-image">
+            <div class="image-caption"><span class="caption-indicator"></span> Kobe & Coco Puff</div>
+          </div>
+          <div class="floating-note"><span class="note-icon">✳</span><span><strong>Kobe & Coco Puff</strong><small>VAPE SHOP</small></span></div>
+        </div>
+      </div>
+      <div class="hero-bottom container">
+        <span>EST. 2024</span><span class="hero-bottom-rule"></span><span>VAPE SHOP</span>
+      </div>
+    </section>
+
+    <section class="value-strip" aria-label="Shop information">
+      <div class="container value-grid">
+        <article class="value-item"><span class="value-number">01</span><div><h2>Adult-only policy</h2><p>Age verification is required.</p></div></article>
+        <article class="value-item"><span class="value-number">02</span><div><h2>Product information</h2><p>Clear details for the display items.</p></div></article>
+        <article class="value-item"><span class="value-number">03</span><div><h2>Local contact</h2><p>Shop details in one convenient place.</p></div></article>
+      </div>
+    </section>
+
+    <section id="about" class="section about-section">
+      <div class="container">
+        <div class="section-kicker">01 / ABOUT US</div>
+        <div class="section-heading-row">
+          <div><h2 class="section-title">A little about<br><span>Kobe & Coco Puff</span></h2></div>
+          <p class="section-intro">A local shop focused on clear product information, responsible sales, and friendly service.</p>
+        </div>
+        <div class="about-layout">
+          <div class="about-copy">
+            <p class="about-lead">We opened Kobe & Coco Puff in 2024 as a small local shop concept.</p>
+            <p>We keep our products organized and our details clear, so you always know what you're getting before you buy.</p>
+            <a href="#contact" class="text-link">Get in touch <span aria-hidden="true">→</span></a>
+          </div>
+          <div class="policy-list">
+            <article class="policy-card"><span class="policy-icon">＋</span><div><h3>18+ only</h3><p>Age verification is required for any age-restricted transaction.</p></div></article>
+            <article class="policy-card"><span class="policy-icon">◎</span><div><h3>Clear information</h3><p>Product details are presented clearly without exaggerated claims.</p></div></article>
+            <article class="policy-card"><span class="policy-icon">⌖</span><div><h3>Local support</h3><p>Contact details and opening hours are available below.</p></div></article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="products" class="section products-section">
+      <div class="container">
+        <div class="section-kicker">02 / PRODUCT DISPLAY</div>
+        <div class="section-heading-row products-heading">
+          <div><h2 class="section-title">Featured <span>catalog.</span></h2></div>
+          <p class="section-intro">Take a look at what's in store, from flavors to devices.</p>
+        </div>
+
+        <div class="product-toolbar">
+          <span>DISPLAY ITEMS</span><span class="catalog-count">06 ITEMS <i></i> VAPE STORE</span>
+        </div>
+
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-image"><img src="c11.jpg" alt="Blongbar blueberry frosty product image" loading="lazy"><span class="product-index">01</span></div>
+            <div class="product-info"><div class="product-meta"><span>DEVICE DISPLAY</span><span class="product-dot"></span></div><h3>Blongbar</h3><p class="product-detail">Blueberry Frosty</p><div class="product-bottom"><span class="product-price">₱500</span><span class="product-label">Sample listing</span></div></div>
+          </article>
+          <article class="product-card">
+            <div class="product-image"><img src="c12.jpg" alt="Blongbar strawberry vanilla product image" loading="lazy"><span class="product-index">02</span></div>
+            <div class="product-info"><div class="product-meta"><span>DEVICE DISPLAY</span><span class="product-dot"></span></div><h3>Blongbar</h3><p class="product-detail">Strawberry Vanilla</p><div class="product-bottom"><span class="product-price">₱500</span><span class="product-label">Sample listing</span></div></div>
+          </article>
+          <article class="product-card">
+            <div class="product-image"><img src="c13.jpg" alt="Blongbar grape candy product image" loading="lazy"><span class="product-index">03</span></div>
+            <div class="product-info"><div class="product-meta"><span>DEVICE DISPLAY</span><span class="product-dot"></span></div><h3>Blongbar</h3><p class="product-detail">Grape Candy</p><div class="product-bottom"><span class="product-price">₱500</span><span class="product-label">Sample listing</span></div></div>
+          </article>
+          <article class="product-card">
+            <div class="product-image"><img src="c17.jpg" alt="Aegis Boost Pro red edition product image" loading="lazy"><span class="product-index">04</span></div>
+            <div class="product-info"><div class="product-meta"><span>DEVICE DISPLAY</span><span class="product-dot"></span></div><h3>Aegis Boost Pro</h3><p class="product-detail">Red Edition</p><div class="product-bottom"><span class="product-price">₱350</span><span class="product-label">Sample listing</span></div></div>
+          </article>
+          <article class="product-card">
+            <div class="product-image"><img src="c18.jpg" alt="Aegis Boost Pro blue edition product image" loading="lazy"><span class="product-index">05</span></div>
+            <div class="product-info"><div class="product-meta"><span>DEVICE DISPLAY</span><span class="product-dot"></span></div><h3>Aegis Boost Pro</h3><p class="product-detail">Blue Edition</p><div class="product-bottom"><span class="product-price">₱280</span><span class="product-label">Sample listing</span></div></div>
+          </article>
+          <article class="product-card">
+            <div class="product-image"><img src="c19.jpg" alt="Aegis Boost Pro black edition product image" loading="lazy"><span class="product-index">06</span></div>
+            <div class="product-info"><div class="product-meta"><span>DEVICE DISPLAY</span><span class="product-dot"></span></div><h3>Aegis Boost Pro</h3><p class="product-detail">Black Edition</p><div class="product-bottom"><span class="product-price">₱399</span><span class="product-label">Sample listing</span></div></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact-section">
+      <div class="container">
+        <div class="section-kicker">03 / CONTACT</div>
+        <div class="section-heading-row">
+          <div><h2 class="section-title">Let's start a<br><span>conversation.</span></h2></div>
+          <p class="section-intro"></p>Have a question? Reach out using the details below or send us a message.</p>
+        </div>
+        <div class="contact-layout">
+          <div class="contact-details">
+            <div class="contact-detail"><span class="detail-label">VISIT</span><p>5985 Mars street Dona Anicia<br>Mabalacat City, Pampanga</p></div>
+            <div class="contact-detail"><span class="detail-label">OPENING HOURS</span><p>Monday – Saturday<br>10:00 AM – 9:00 PM</p></div>
+            <div class="contact-detail"><span class="detail-label">EMAIL</span><p><a href="">chevvane@gmail.com ↗</a></p></div>
+          </div>
+          <form id="contact-form" class="contact-form" novalidate>
+            <div class="form-heading"><h3>Send a message</h3><p>All fields are required.</p></div>
+            <label for="name">Your name</label><input id="name" name="name" type="text" autocomplete="name" placeholder="Enter your name" required>
+            <label for="email">Email address</label><input id="email" name="email" type="email" autocomplete="email" placeholder="name@example.com" required>
+            <label for="message">Message</label><textarea id="message" name="message" rows="4" placeholder="Write your message here..." required></textarea>
+            <button type="submit" class="button button-primary form-submit">Send message <span aria-hidden="true">↗</span></button>
+            <p id="form-status" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand footer-brand" href="#top"><span class="brand-symbol" aria-hidden="true"><span></span><span></span></span><span>Kobe<span class="brand-light"> &amp; Coco Puff</span></span></a>
+      <p>© 2026 Kobe & Coco Puff. Fictional shop made for a class lab. Adults 18+ only. Nicotine is addictive.</p>
+      <a class="back-top" href="#top">BACK TO TOP ↑</a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
